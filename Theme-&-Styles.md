@@ -13,15 +13,32 @@
     </ul>
   </ul>
 
-  <!-- کد XML با LTR -->
-  <div dir="ltr" style="background-color:#f4f4f4; padding:10px; border-radius:5px; margin-top:10px;">
-<pre>
-<ResourceDictionary.MergedDictionaries>
-    <ResourceDictionary Source="Resources/Styles/Colors.xaml" />
-    <ResourceDictionary Source="Resources/Styles/Styles.xaml" />
-</ResourceDictionary.MergedDictionaries>
-</pre>
-  </div>
+<div dir="ltr">
+
+
+
+```xaml
+
+<?xml version = "1.0" encoding = "UTF-8" ?>
+<Application xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:local="clr-namespace:Resume.Maui"
+             x:Class="Resume.Maui.App">
+    <Application.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <ResourceDictionary Source="Resources/Styles/Colors.xaml" />
+                <ResourceDictionary Source="Resources/Themes/Default.xaml" />
+                <ResourceDictionary Source="Resources/Styles/Styles.xaml" />
+            </ResourceDictionary.MergedDictionaries>
+        </ResourceDictionary>
+    </Application.Resources>
+</Application>
+
+
+```
+
+</div>
 </div>
 
 <!-- باکس لینک به Discussions -->
