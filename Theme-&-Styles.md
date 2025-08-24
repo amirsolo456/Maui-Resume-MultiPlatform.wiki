@@ -44,7 +44,7 @@
 <!-- باکس لینک به Discussions -->
 <div style="border:2px solid #3498db; background-color:#e8f6ff; padding:15px; border-radius:8px; margin:10px 0;">
   <h2>💬 لینک به Discussions</h2>
-  <p>برای ثبت تجربه‌های جدید یا بحث درباره مشکلات تم، از <a href="https://github.com/amirsolo456/Maui-Resume-MultiPlatform/discussions">Discussion Notes</a> استفاده کنید.</p>
+  <p>برای ثبت تجربه‌های جدید یا بحث درباره مشکلات تم، از <a href="https://github.com/amirsolo456/Maui-Resume-MultiPlatform/discussions/1">Discussion Notes</a> استفاده کنید.</p>
 </div>
 
 <!-- باکس نکات اضافی -->
