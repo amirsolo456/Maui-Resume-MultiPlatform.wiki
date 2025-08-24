@@ -6,9 +6,9 @@
 <div style="border:2px solid #f39c12; background-color:#fff3e0; padding:15px; border-radius:8px; margin:10px 0;">
   <h2>⚠️ نکته مهم: ترتیب ResourceDictionary</h2>
   <ul>
-    <li>در MAUI، وقتی ResourceDictionary ها لود میشن، ترتیب اهمیت داره:</li>
+    <li>در MAUI کلاس App.xaml، وقتی ResourceDictionary ها لود میشن، ترتیب اهمیت داره:</li>
     <ul>
-      <li>Colors باید <strong>قبل از</strong> Styles لود بشه.</li>
+      <li>Colors باید <strong>قبل از</strong> Styles  لود بشه همچنین هر فایل دیگه ای هم که خودتون ساختید این نکته رو رعایت کنید .</li>
       <li>اگر ترتیب اشتباه باشه، ارور <code>StaticResource not found for key Primary</code> دریافت می‌کنیم.</li>
     </ul>
   </ul>
