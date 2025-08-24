@@ -1,7 +1,7 @@
 <div dir="rtl">
 
 # Shared Projects
-وقتی شما میخواهید در پروژه ی .Net Maui Multi Project یه پروژه Maui Class Library بسازید .بعد از ساختن باید از پروژه اصلی Maui رفرنس بزنید به پروژه ی Shared ولی با خطا مواجه میشید!
+وقتی شما میخواهید در پروژه ی `.Net Maui Multi-Project App` یه پروژه `Maui Class Library` بسازید .بعد از ساختن باید از پروژه اصلی Maui رفرنس بزنید به پروژه ی Shared ولی با خطا مواجه میشید!
 شما باید خودتون .NetFramework Class Library رو از
 
 <div dir="ltr">
@@ -52,7 +52,7 @@
 <!-- باکس لینک به Discussions -->
 <div style="border:2px solid #3498db; background-color:#e8f6ff; padding:15px; border-radius:8px; margin:10px 0;">
   <h2>💬 لینک به Discussions</h2>
-  <p>برای ثبت تجربه‌های جدید یا بحث درباره مشکلات رفرنس، از <a href="https://github.com/amirsolo456/Maui-Resume-MultiPlatform/discussions">Discussion Notes</a> استفاده کنید.</p>
+  <p>برای ثبت تجربه‌های جدید یا بحث درباره مشکلات رفرنس، از <a href="https://github.com/amirsolo456/Maui-Resume-MultiPlatform/discussions/2">Discussion Notes</a> استفاده کنید.</p>
 </div>
 
 <!-- باکس نکات اضافی -->
