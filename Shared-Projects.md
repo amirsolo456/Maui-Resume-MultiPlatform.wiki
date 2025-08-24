@@ -1,6 +1,43 @@
 <div dir="rtl">
 
 # Shared Projects
+وقتی شما میخواهید در پروژه ی .Net Maui Multi Project یه پروژه Maui Class Library بسازید .بعد از ساختن باید از پروژه اصلی Maui رفرنس بزنید به پروژه ی Shared ولی با خطا مواجه میشید!
+شما باید خودتون .NetFramework Class Library رو از
+
+<div dir="ltr">
+
+```xaml
+	<TargetFrameworks>net9.0-android;net9.0-ios;net9.0-maccatalyst</TargetFrameworks>
+	<TargetFrameworks Condition="$([MSBuild]::IsOSPlatform('windows'))">$(TargetFrameworks);net9.0-windows10.0.19041.0</TargetFrameworks>
+```
+</div>
+
+تغیر بدید به:
+
+<div dir="ltr">
+
+```xaml
+	<TargetFramework>net9.0</TargetFramework>
+```
+
+ </div>
+
+همچنین این سورس هارو هم کامنت کنید:
+
+<div dir="ltr">
+
+```xaml
+
+		<!--<SupportedOSPlatformVersion Condition="$([MSBuild]::GetTargetPlatformIdentifier('$(TargetFramework)')) == 'ios'">15.0</SupportedOSPlatformVersion>
+		<SupportedOSPlatformVersion Condition="$([MSBuild]::GetTargetPlatformIdentifier('$(TargetFramework)')) == 'maccatalyst'">15.0</SupportedOSPlatformVersion>
+		<SupportedOSPlatformVersion Condition="$([MSBuild]::GetTargetPlatformIdentifier('$(TargetFramework)')) == 'android'">21.0</SupportedOSPlatformVersion>
+		<SupportedOSPlatformVersion Condition="$([MSBuild]::GetTargetPlatformIdentifier('$(TargetFramework)')) == 'windows'">10.0.17763.0</SupportedOSPlatformVersion>
+		<TargetPlatformMinVersion Condition="$([MSBuild]::GetTargetPlatformIdentifier('$(TargetFramework)')) == 'windows'">10.0.17763.0</TargetPlatformMinVersion>
+		<SupportedOSPlatformVersion Condition="$([MSBuild]::GetTargetPlatformIdentifier('$(TargetFramework)')) == 'tizen'">6.5</SupportedOSPlatformVersion>-->
+
+```
+
+</div>
 
 <!-- باکس نکات مهم -->
 <div style="border:2px solid #f39c12; background-color:#fff3e0; padding:15px; border-radius:8px; margin:10px 0;">
